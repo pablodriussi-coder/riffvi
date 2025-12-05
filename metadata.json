@@ -1,0 +1,8 @@
+{
+  "name": "RhythmCam",
+  "description": "Create music videos by recording clips synchronized to your favorite songs. Pause and resume recording seamlessly.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
